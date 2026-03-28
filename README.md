@@ -1,16 +1,26 @@
-## Hi there 👋
+# hey, I'm Divyesh
 
-<!--
-**divyeshodedara/divyeshodedara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+cs student. i build backends that don't fall apart when things get weird.
 
-Here are some ideas to get you started:
+not chasing frameworks — trying to understand _why_ things work before picking up the next tool.  
+most of what i've learned came from things breaking in ways i didn't expect.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+`Node.js` `Express` `MongoDB` `Redis` `Socket.IO` `React` `TanStack Query` `Prisma` `PostgreSQL`
+`AWS` `Docker` `Cloudinary` `Git` `JWT`
+
+---
+
+<div align="center">
+
+![streak](https://streak-stats.demolab.com?user=divyeshodedara&theme=github-dark&hide_border=true)
+
+![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=divyeshodedara&theme=github-compact)
+
+</div>
+
+---
+
+📍 India &nbsp;·&nbsp; open to internships  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/divyesh-odedara)
